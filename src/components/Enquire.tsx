@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { site, works } from "@/content/site";
-import { ENQUIRE_EVENT } from "./Room";
+import { ENQUIRE_EVENT } from "./EnquireLink";
 
 const OTHER = "A commission or something else";
 
@@ -39,8 +39,8 @@ export function Enquire() {
   };
 
   return (
-    <section className="enquire" id="enquire" aria-labelledby="enquire-title">
-      <div className="wrap enquire__grid">
+    <section className="enquire" id="enquire" data-tone="day" aria-labelledby="enquire-title">
+      <div className="enquire__grid">
         <div>
           <h2 id="enquire-title">Ask about a painting</h2>
           <p>Enquiries are answered on Instagram. Write your message here, copy it, then paste it into a direct message.</p>
