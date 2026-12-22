@@ -55,7 +55,7 @@ h2 { font-size: clamp(3rem, 6.4vw, 6.6rem); letter-spacing: -.015em; }
 /* Words that light up */
 .words { height: 220svh; }
 .words__pin { position: sticky; top: 0; min-height: 100svh; display: grid; align-content: center; gap: 2.4rem; padding: 90px var(--gutter); }
-.words p { font: 400 clamp(2.3rem, 5.7vw, 6rem)/1.1 var(--font-display), serif; letter-spacing: -.015em; max-width: 19em; }
+.words p { font: 400 clamp(2.3rem, 5.7vw, 6rem)/1.1 var(--font-display), serif; letter-spacing: -.015em; max-width: 19em; text-wrap: balance; }
 .words span { opacity: clamp(.16, calc(var(--p, 1) * (var(--n) + 6) * 1.12 - var(--i)), 1); }
 .words footer { color: var(--soft); }
 
