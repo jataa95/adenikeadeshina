@@ -1,16 +1,16 @@
 import type { StaticImageData } from "next/image";
-import hope from "@/images/hope.jpg";
-import hopeFace from "@/images/hope-face.jpg";
-import hopeEyes from "@/images/hope-eyes.jpg";
-import hopeCan from "@/images/hope-can.jpg";
-import hopeTulips from "@/images/hope-tulips.jpg";
-import within from "@/images/within.jpg";
-import withinFace from "@/images/within-face.jpg";
-import withinTulips from "@/images/within-tulips.jpg";
-import rest from "@/images/rest.jpg";
-import restFace from "@/images/rest-face.jpg";
-import restHand from "@/images/rest-hand.jpg";
-import mask from "@/images/mask.jpg";
+import hope from "@/images/hope.webp";
+import hopeFace from "@/images/hope-face.webp";
+import hopeEyes from "@/images/hope-eyes.webp";
+import hopeCan from "@/images/hope-can.webp";
+import hopeTulips from "@/images/hope-tulips.webp";
+import within from "@/images/within.webp";
+import withinFace from "@/images/within-face.webp";
+import withinTulips from "@/images/within-tulips.webp";
+import rest from "@/images/rest.webp";
+import restFace from "@/images/rest-face.webp";
+import restHand from "@/images/rest-hand.webp";
+import mask from "@/images/mask.webp";
 
 export const site = {
   name: "Adenike Adeshina",

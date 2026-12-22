@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import { useEffect, useRef } from "react";
-import hopeFace from "@/images/hope-face.jpg";
-import withinFace from "@/images/within-face.jpg";
+import hopeFace from "@/images/hope-face.webp";
+import withinFace from "@/images/within-face.webp";
 
 /** Two painted arches facing each other. The window light on the wall follows the pointer, or the scroll on touch. */
 export function Hero() {
@@ -34,7 +34,7 @@ export function Hero() {
       <div className="hero__light" aria-hidden="true" />
       <div className="hero__floor" aria-hidden="true"><i /></div>
       <a className="arch arch--l" href="#the-light-within">
-        <Image src={withinFace} alt="The Light Within, detail: a woman in violet lifts her face to the right" sizes="(max-width: 900px) 46vw, 27vw" preload placeholder="blur" quality={85} />
+        <Image src={withinFace} alt="The Light Within, detail: a woman in violet lifts her face to the right" sizes="(max-width: 900px) 46vw, 27vw" preload placeholder="blur" />
       </a>
       <div className="hero__text">
         <h1>Adenike Adeshina</h1>
@@ -42,7 +42,7 @@ export function Hero() {
         <a className="btn" href="#works">See the paintings</a>
       </div>
       <a className="arch arch--r" href="#hope-for-light">
-        <Image src={hopeFace} alt="Hope for Light, detail: a woman in yellow lifts her face to the left" sizes="(max-width: 900px) 46vw, 27vw" preload placeholder="blur" quality={85} />
+        <Image src={hopeFace} alt="Hope for Light, detail: a woman in yellow lifts her face to the left" sizes="(max-width: 900px) 46vw, 27vw" preload placeholder="blur" />
       </a>
     </section>
   );

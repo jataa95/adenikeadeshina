@@ -46,7 +46,7 @@ export function Room({ work, flip, wide, children }: Props) {
     >
       <div className="wrap room__grid">
         <button className="painting" onClick={() => open(0)} aria-label={`View ${work.title} larger`}>
-          <Image src={main.image} alt={main.alt} placeholder="blur" quality={85} sizes={wide ? "(max-width: 1300px) 92vw, 1200px" : "(max-width: 900px) 92vw, 50vw"} />
+          <Image src={main.image} alt={main.alt} placeholder="blur" sizes={wide ? "(max-width: 1300px) 92vw, 1200px" : "(max-width: 900px) 92vw, 50vw"} />
         </button>
 
         <div className="room__text">
@@ -108,7 +108,7 @@ export function Room({ work, flip, wide, children }: Props) {
             src={view.image}
             alt={view.alt}
             placeholder="blur"
-            quality={85}
+           
             sizes="(max-width: 900px) 200vw, 1440px"
             style={zoom ? { transform: "scale(2.4)", transformOrigin: `${zoom.x}% ${zoom.y}%` } : undefined}
           />
